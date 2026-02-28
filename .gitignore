@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+
+# Mac
+.DS_Store
+
+# Temp files
+temp_*.jpg
+
+# Models
+*.pt
+
+# Streamlit
+.streamlit/
+
+# Logs
+*.log
